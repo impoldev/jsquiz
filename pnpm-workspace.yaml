@@ -1,3 +1,6 @@
+allowBuilds:
+  '@swc/core@1.16.31': true
+
 minimumReleaseAgeExclude:
   - '@typescript/typescript-aix-ppc64@7.1.2'
   - '@typescript/typescript-android-arm64@7.1.2'
